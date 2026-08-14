@@ -18,11 +18,11 @@ plugins {
 }
 
 android {
-    namespace = "com.watchface.noneedles"
+    namespace = "com.watchface.fireworks"
     compileSdk = 33
 
     defaultConfig {
-        applicationId = "com.watchface.noneedles"
+        applicationId = "com.watchface.fireworks"
         minSdk = 33
         targetSdk = 33
         versionCode = 1

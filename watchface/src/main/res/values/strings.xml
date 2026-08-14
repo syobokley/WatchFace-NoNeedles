@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 
 <resources>
-	<string name="watch_face_name">No Needles</string>
+	<string name="watch_face_name">Fireworks</string>
 
 	<string name="color_label_second">Second Dial Color</string>
 	<string name="color_label_minute">Minute Dial Color</string>

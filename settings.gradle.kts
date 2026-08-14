@@ -28,5 +28,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "NoNeedles"
+rootProject.name = "Fireworks"
 include(":watchface")
