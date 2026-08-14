@@ -28,7 +28,9 @@
 	<string name="magenta_light">#F000A0</string>
 
 	<string name="slot_top">Top</string>
-	<string name="slot_right">Right</string>
+	<string name="slot_upperright">Upper Right</string>
+	<string name="slot_lowerright">Lower Right</string>
 	<string name="slot_bottom">Bottom</string>
-	<string name="slot_left">Left</string>
+	<string name="slot_upperleft">Upper Left</string>
+	<string name="slot_lowerleft">Lower Left</string>
 </resources>

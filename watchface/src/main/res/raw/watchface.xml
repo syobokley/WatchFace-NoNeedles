@@ -4,39 +4,39 @@
 	<UserConfigurations>
 		<ColorConfiguration id="colorSecond" displayName="color_label_second"
 			defaultValue="0">
-			<ColorOption id="0" displayName="color_theme_0" colors="#f0f0f0"/>
-			<ColorOption id="1" displayName="color_theme_1" colors="#f04060"/>
-			<ColorOption id="2" displayName="color_theme_2" colors="#f08050"/>
-			<ColorOption id="3" displayName="color_theme_3" colors="#f0e060"/>
-			<ColorOption id="4" displayName="color_theme_4" colors="#b0f060"/>
-			<ColorOption id="5" displayName="color_theme_5" colors="#40f0c0"/>
-			<ColorOption id="6" displayName="color_theme_6" colors="#80a0f0"/>
-			<ColorOption id="7" displayName="color_theme_7" colors="#9050f0"/>
-			<ColorOption id="8" displayName="color_theme_8" colors="#f040a0"/>
+			<ColorOption id="0" displayName="color_theme_0" colors="#f0f0f0 #d0d0d0"/>
+			<ColorOption id="1" displayName="color_theme_1" colors="#f04060 #ff90b0"/>
+			<ColorOption id="2" displayName="color_theme_2" colors="#f08050 #ffc0a0"/>
+			<ColorOption id="3" displayName="color_theme_3" colors="#f0e060 #fff0a0"/>
+			<ColorOption id="4" displayName="color_theme_4" colors="#b0f060 #e0ffb0"/>
+			<ColorOption id="5" displayName="color_theme_5" colors="#40f0c0 #a0fff0"/>
+			<ColorOption id="6" displayName="color_theme_6" colors="#80a0f0 #b0d0ff"/>
+			<ColorOption id="7" displayName="color_theme_7" colors="#9050f0 #c090ff"/>
+			<ColorOption id="8" displayName="color_theme_8" colors="#f040a0 #ff90e0"/>
 		</ColorConfiguration>
 		<ColorConfiguration id="colorMinute" displayName="color_label_minute"
 			defaultValue="0">
-			<ColorOption id="0" displayName="color_theme_0" colors="#f0f0f0"/>
-			<ColorOption id="1" displayName="color_theme_1" colors="#f04060"/>
-			<ColorOption id="2" displayName="color_theme_2" colors="#f08050"/>
-			<ColorOption id="3" displayName="color_theme_3" colors="#f0e060"/>
-			<ColorOption id="4" displayName="color_theme_4" colors="#b0f060"/>
-			<ColorOption id="5" displayName="color_theme_5" colors="#40f0c0"/>
-			<ColorOption id="6" displayName="color_theme_6" colors="#80a0f0"/>
-			<ColorOption id="7" displayName="color_theme_7" colors="#9050f0"/>
-			<ColorOption id="8" displayName="color_theme_8" colors="#f040a0"/>
+			<ColorOption id="0" displayName="color_theme_0" colors="#f0f0f0 #d0d0d0"/>
+			<ColorOption id="1" displayName="color_theme_1" colors="#f04060 #ff90b0"/>
+			<ColorOption id="2" displayName="color_theme_2" colors="#f08050 #ffc0a0"/>
+			<ColorOption id="3" displayName="color_theme_3" colors="#f0e060 #fff0a0"/>
+			<ColorOption id="4" displayName="color_theme_4" colors="#b0f060 #e0ffb0"/>
+			<ColorOption id="5" displayName="color_theme_5" colors="#40f0c0 #a0fff0"/>
+			<ColorOption id="6" displayName="color_theme_6" colors="#80a0f0 #b0d0ff"/>
+			<ColorOption id="7" displayName="color_theme_7" colors="#9050f0 #c090ff"/>
+			<ColorOption id="8" displayName="color_theme_8" colors="#f040a0 #ff90e0"/>
 		</ColorConfiguration>
 		<ColorConfiguration id="colorHour" displayName="color_label_hour"
 			defaultValue="0">
-			<ColorOption id="0" displayName="color_theme_0" colors="#f0f0f0"/>
-			<ColorOption id="1" displayName="color_theme_1" colors="#f04060"/>
-			<ColorOption id="2" displayName="color_theme_2" colors="#f08050"/>
-			<ColorOption id="3" displayName="color_theme_3" colors="#f0e060"/>
-			<ColorOption id="4" displayName="color_theme_4" colors="#b0f060"/>
-			<ColorOption id="5" displayName="color_theme_5" colors="#40f0c0"/>
-			<ColorOption id="6" displayName="color_theme_6" colors="#80a0f0"/>
-			<ColorOption id="7" displayName="color_theme_7" colors="#9050f0"/>
-			<ColorOption id="8" displayName="color_theme_8" colors="#f040a0"/>
+			<ColorOption id="0" displayName="color_theme_0" colors="#f0f0f0 #d0d0d0"/>
+			<ColorOption id="1" displayName="color_theme_1" colors="#f04060 #ff90b0"/>
+			<ColorOption id="2" displayName="color_theme_2" colors="#f08050 #ffc0a0"/>
+			<ColorOption id="3" displayName="color_theme_3" colors="#f0e060 #fff0a0"/>
+			<ColorOption id="4" displayName="color_theme_4" colors="#b0f060 #e0ffb0"/>
+			<ColorOption id="5" displayName="color_theme_5" colors="#40f0c0 #a0fff0"/>
+			<ColorOption id="6" displayName="color_theme_6" colors="#80a0f0 #b0d0ff"/>
+			<ColorOption id="7" displayName="color_theme_7" colors="#9050f0 #c090ff"/>
+			<ColorOption id="8" displayName="color_theme_8" colors="#f040a0 #ff90e0"/>
 		</ColorConfiguration>
 		<ColorConfiguration id="colorSlot" displayName="color_label_slot"
 			defaultValue="0">
@@ -53,294 +53,295 @@
 	</UserConfigurations>
 
 	<Scene>
-		<Group name="index_second" x="0" y="0" width="450" height="450">
+		<Group name="index_second" x="0" y="0" width="450" height="450"
+			tintColor="[CONFIGURATION.colorSecond.1]">
 			<!-- Indexes Large -->
 			<PartImage x="216" y="5" width="18" height="18"
-				tintColor="#C0202020">
+				tintColor="#C0404040">
 				<Image resource="index_large" />
 			</PartImage>
 			<PartDraw x="0" y="0" width="450" height="450">
 				<Line startX="445.0" endX="430.0" startY="225.0" endY="225.0">
 					<Stroke thickness="15.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
 				<Line startX="225.0" endX="225.0" startY="445.0" endY="430.0">
 					<Stroke thickness="15.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
 				<Line startX="5.0" endX="20.0" startY="225.0" endY="225.0">
 					<Stroke thickness="15.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
 			</PartDraw>
 			<PartDraw angle="30.0" x="0" y="0" width="450" height="450"
 				pivotX="0.5" pivotY="0.5">
 				<Line startX="225.0" endX="225.0" startY="5.0" endY="20.0">
 					<Stroke thickness="15.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
 				<Line startX="445.0" endX="430.0" startY="225.0" endY="225.0">
 					<Stroke thickness="15.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
 				<Line startX="225.0" endX="225.0" startY="445.0" endY="430.0">
 					<Stroke thickness="15.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
 				<Line startX="5.0" endX="20.0" startY="225.0" endY="225.0">
 					<Stroke thickness="15.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
 			</PartDraw>
 			<PartDraw angle="60.0" x="0" y="0" width="450" height="450"
 				pivotX="0.5" pivotY="0.5">
 				<Line startX="225.0" endX="225.0" startY="5.0" endY="20.0">
 					<Stroke thickness="15.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
 				<Line startX="445.0" endX="430.0" startY="225.0" endY="225.0">
 					<Stroke thickness="15.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
 				<Line startX="225.0" endX="225.0" startY="445.0" endY="430.0">
 					<Stroke thickness="15.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
 				<Line startX="5.0" endX="20.0" startY="225.0" endY="225.0">
 					<Stroke thickness="15.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
 			</PartDraw>
 
 			<!-- Indexes small -->
 			<PartDraw angle="6.0" x="0" y="0" width="450" height="450"
 				pivotX="0.5" pivotY="0.5">
-				<Line startX="225.0" endX="225.0" startY="5.0" endY="15.0">
+				<Line startX="225.0" endX="225.0" startY="10.0" endY="20.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="445.0" endX="435.0" startY="225.0" endY="225.0">
+				<Line startX="440.0" endX="430.0" startY="225.0" endY="225.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="225.0" endX="225.0" startY="445.0" endY="435.0">
+				<Line startX="225.0" endX="225.0" startY="440.0" endY="430.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="5.0" endX="15.0" startY="225.0" endY="225.0">
+				<Line startX="10.0" endX="20.0" startY="225.0" endY="225.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
 			</PartDraw>
 			<PartDraw angle="12.0" x="0" y="0" width="450" height="450"
 				pivotX="0.5" pivotY="0.5">
-				<Line startX="225.0" endX="225.0" startY="5.0" endY="15.0">
+				<Line startX="225.0" endX="225.0" startY="10.0" endY="20.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="445.0" endX="435.0" startY="225.0" endY="225.0">
+				<Line startX="440.0" endX="430.0" startY="225.0" endY="225.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="225.0" endX="225.0" startY="445.0" endY="435.0">
+				<Line startX="225.0" endX="225.0" startY="440.0" endY="430.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="5.0" endX="15.0" startY="225.0" endY="225.0">
+				<Line startX="10.0" endX="20.0" startY="225.0" endY="225.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
 			</PartDraw>
 			<PartDraw angle="18.0" x="0" y="0" width="450" height="450"
 				pivotX="0.5" pivotY="0.5">
-				<Line startX="225.0" endX="225.0" startY="5.0" endY="15.0">
+				<Line startX="225.0" endX="225.0" startY="10.0" endY="20.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="445.0" endX="435.0" startY="225.0" endY="225.0">
+				<Line startX="440.0" endX="430.0" startY="225.0" endY="225.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="225.0" endX="225.0" startY="445.0" endY="435.0">
+				<Line startX="225.0" endX="225.0" startY="440.0" endY="430.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="5.0" endX="15.0" startY="225.0" endY="225.0">
+				<Line startX="10.0" endX="20.0" startY="225.0" endY="225.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
 			</PartDraw>
 			<PartDraw angle="24.0" x="0" y="0" width="450" height="450"
 				pivotX="0.5" pivotY="0.5">
-				<Line startX="225.0" endX="225.0" startY="5.0" endY="15.0">
+				<Line startX="225.0" endX="225.0" startY="10.0" endY="20.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="445.0" endX="435.0" startY="225.0" endY="225.0">
+				<Line startX="440.0" endX="430.0" startY="225.0" endY="225.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="225.0" endX="225.0" startY="445.0" endY="435.0">
+				<Line startX="225.0" endX="225.0" startY="440.0" endY="430.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="5.0" endX="15.0" startY="225.0" endY="225.0">
+				<Line startX="10.0" endX="20.0" startY="225.0" endY="225.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
 			</PartDraw>
 
 			<PartDraw angle="36.0" x="0" y="0" width="450" height="450"
 				pivotX="0.5" pivotY="0.5">
-				<Line startX="225.0" endX="225.0" startY="5.0" endY="15.0">
+				<Line startX="225.0" endX="225.0" startY="10.0" endY="20.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="445.0" endX="435.0" startY="225.0" endY="225.0">
+				<Line startX="440.0" endX="430.0" startY="225.0" endY="225.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="225.0" endX="225.0" startY="445.0" endY="435.0">
+				<Line startX="225.0" endX="225.0" startY="440.0" endY="430.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="5.0" endX="15.0" startY="225.0" endY="225.0">
+				<Line startX="10.0" endX="20.0" startY="225.0" endY="225.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
 			</PartDraw>
 			<PartDraw angle="42.0" x="0" y="0" width="450" height="450"
 				pivotX="0.5" pivotY="0.5">
-				<Line startX="225.0" endX="225.0" startY="5.0" endY="15.0">
+				<Line startX="225.0" endX="225.0" startY="10.0" endY="20.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="445.0" endX="435.0" startY="225.0" endY="225.0">
+				<Line startX="440.0" endX="430.0" startY="225.0" endY="225.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="225.0" endX="225.0" startY="445.0" endY="435.0">
+				<Line startX="225.0" endX="225.0" startY="440.0" endY="430.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="5.0" endX="15.0" startY="225.0" endY="225.0">
+				<Line startX="10.0" endX="20.0" startY="225.0" endY="225.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
 			</PartDraw>
 			<PartDraw angle="48.0" x="0" y="0" width="450" height="450"
 				pivotX="0.5" pivotY="0.5">
-				<Line startX="225.0" endX="225.0" startY="5.0" endY="15.0">
+				<Line startX="225.0" endX="225.0" startY="10.0" endY="20.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="445.0" endX="435.0" startY="225.0" endY="225.0">
+				<Line startX="440.0" endX="430.0" startY="225.0" endY="225.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="225.0" endX="225.0" startY="445.0" endY="435.0">
+				<Line startX="225.0" endX="225.0" startY="440.0" endY="430.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="5.0" endX="15.0" startY="225.0" endY="225.0">
+				<Line startX="10.0" endX="20.0" startY="225.0" endY="225.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
 			</PartDraw>
 			<PartDraw angle="54.0" x="0" y="0" width="450" height="450"
 				pivotX="0.5" pivotY="0.5">
-				<Line startX="225.0" endX="225.0" startY="5.0" endY="15.0">
+				<Line startX="225.0" endX="225.0" startY="10.0" endY="20.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="445.0" endX="435.0" startY="225.0" endY="225.0">
+				<Line startX="440.0" endX="430.0" startY="225.0" endY="225.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="225.0" endX="225.0" startY="445.0" endY="435.0">
+				<Line startX="225.0" endX="225.0" startY="440.0" endY="430.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="5.0" endX="15.0" startY="225.0" endY="225.0">
+				<Line startX="10.0" endX="20.0" startY="225.0" endY="225.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
 			</PartDraw>
 
 			<PartDraw angle="66.0" x="0" y="0" width="450" height="450"
 				pivotX="0.5" pivotY="0.5">
-				<Line startX="225.0" endX="225.0" startY="5.0" endY="15.0">
+				<Line startX="225.0" endX="225.0" startY="10.0" endY="20.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="445.0" endX="435.0" startY="225.0" endY="225.0">
+				<Line startX="440.0" endX="430.0" startY="225.0" endY="225.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="225.0" endX="225.0" startY="445.0" endY="435.0">
+				<Line startX="225.0" endX="225.0" startY="440.0" endY="430.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="5.0" endX="15.0" startY="225.0" endY="225.0">
+				<Line startX="10.0" endX="20.0" startY="225.0" endY="225.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
 			</PartDraw>
 			<PartDraw angle="72.0" x="0" y="0" width="450" height="450"
 				pivotX="0.5" pivotY="0.5">
-				<Line startX="225.0" endX="225.0" startY="5.0" endY="15.0">
+				<Line startX="225.0" endX="225.0" startY="10.0" endY="20.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="445.0" endX="435.0" startY="225.0" endY="225.0">
+				<Line startX="440.0" endX="430.0" startY="225.0" endY="225.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="225.0" endX="225.0" startY="445.0" endY="435.0">
+				<Line startX="225.0" endX="225.0" startY="440.0" endY="430.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="5.0" endX="15.0" startY="225.0" endY="225.0">
+				<Line startX="10.0" endX="20.0" startY="225.0" endY="225.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
 			</PartDraw>
 			<PartDraw angle="78.0" x="0" y="0" width="450" height="450"
 				pivotX="0.5" pivotY="0.5">
-				<Line startX="225.0" endX="225.0" startY="5.0" endY="15.0">
+				<Line startX="225.0" endX="225.0" startY="10.0" endY="20.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="445.0" endX="435.0" startY="225.0" endY="225.0">
+				<Line startX="440.0" endX="430.0" startY="225.0" endY="225.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="225.0" endX="225.0" startY="445.0" endY="435.0">
+				<Line startX="225.0" endX="225.0" startY="440.0" endY="430.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="5.0" endX="15.0" startY="225.0" endY="225.0">
+				<Line startX="10.0" endX="20.0" startY="225.0" endY="225.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
 			</PartDraw>
 			<PartDraw angle="84.0" x="0" y="0" width="450" height="450"
 				pivotX="0.5" pivotY="0.5">
-				<Line startX="225.0" endX="225.0" startY="5.0" endY="15.0">
+				<Line startX="225.0" endX="225.0" startY="10.0" endY="20.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="445.0" endX="435.0" startY="225.0" endY="225.0">
+				<Line startX="440.0" endX="430.0" startY="225.0" endY="225.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="225.0" endX="225.0" startY="445.0" endY="435.0">
+				<Line startX="225.0" endX="225.0" startY="440.0" endY="430.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
-				<Line startX="5.0" endX="15.0" startY="225.0" endY="225.0">
+				<Line startX="10.0" endX="20.0" startY="225.0" endY="225.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#C0202020"/>
+						color="#C0404040"/>
 				</Line>
 			</PartDraw>
 
@@ -350,374 +351,376 @@
 				<Variant mode="AMBIENT" target="alpha" value="0"/>
 				<Line startX="10" endX="10" startY="4" endY="25">
 					<Stroke thickness="20" cap="BUTT"
-						color="[CONFIGURATION.colorSecond]"/>
+						color="[CONFIGURATION.colorSecond.0]"/>
 				</Line>
 				<Transform target="angle" value="[SECOND]*6.0"/>
 			</PartDraw>
 		</Group>
-		<Group name="index_minute" x="0" y="0" width="450" height="450">
+		<Group name="index_minute" x="0" y="0" width="450" height="450"
+			tintColor="[CONFIGURATION.colorMinute.1]">
 			<!-- Indexes large -->
 			<PartDraw x="0" y="0" width="450" height="450">
-				<Line startX="225.0" endX="225.0" startY="30.0" endY="55.0">
+				<Line startX="225.0" endX="225.0" startY="30.0" endY="60.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="420.0" endX="395.0" startY="225.0" endY="225.0">
+				<Line startX="420.0" endX="390.0" startY="225.0" endY="225.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="225.0" endX="225.0" startY="420.0" endY="395.0">
+				<Line startX="225.0" endX="225.0" startY="420.0" endY="390.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="30.0" endX="55.0" startY="225.0" endY="225.0">
+				<Line startX="30.0" endX="60.0" startY="225.0" endY="225.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
 			</PartDraw>
 			<PartDraw angle="30.0" x="0" y="0" width="450" height="450"
 				pivotX="0.5" pivotY="0.5">
-				<Line startX="225.0" endX="225.0" startY="30.0" endY="55.0">
+				<Line startX="225.0" endX="225.0" startY="30.0" endY="60.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="420.0" endX="395.0" startY="225.0" endY="225.0">
+				<Line startX="420.0" endX="390.0" startY="225.0" endY="225.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="225.0" endX="225.0" startY="420.0" endY="395.0">
+				<Line startX="225.0" endX="225.0" startY="420.0" endY="390.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="30.0" endX="55.0" startY="225.0" endY="225.0">
+				<Line startX="30.0" endX="60.0" startY="225.0" endY="225.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
 			</PartDraw>
 			<PartDraw angle="60.0" x="0" y="0" width="450" height="450"
 				pivotX="0.5" pivotY="0.5">
-				<Line startX="225.0" endX="225.0" startY="30.0" endY="55.0">
+				<Line startX="225.0" endX="225.0" startY="30.0" endY="60.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="420.0" endX="395.0" startY="225.0" endY="225.0">
+				<Line startX="420.0" endX="390.0" startY="225.0" endY="225.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="225.0" endX="225.0" startY="420.0" endY="395.0">
+				<Line startX="225.0" endX="225.0" startY="420.0" endY="390.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="30.0" endX="55.0" startY="225.0" endY="225.0">
+				<Line startX="30.0" endX="60.0" startY="225.0" endY="225.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
 			</PartDraw>
 
 			<!-- Indexes small -->
 			<PartDraw angle="6.0" x="0" y="0" width="450" height="450"
 				pivotX="0.5" pivotY="0.5">
-				<Line startX="225.0" endX="225.0" startY="25.0" endY="45.0">
+				<Line startX="225.0" endX="225.0" startY="30.0" endY="55.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="425.0" endX="405.0" startY="225.0" endY="225.0">
+				<Line startX="420.0" endX="395.0" startY="225.0" endY="225.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="225.0" endX="225.0" startY="425.0" endY="405.0">
+				<Line startX="225.0" endX="225.0" startY="420.0" endY="395.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="25.0" endX="45.0" startY="225.0" endY="225.0">
+				<Line startX="30.0" endX="55.0" startY="225.0" endY="225.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
 			</PartDraw>
 			<PartDraw angle="12.0" x="0" y="0" width="450" height="450"
 				pivotX="0.5" pivotY="0.5">
-				<Line startX="225.0" endX="225.0" startY="25.0" endY="45.0">
+				<Line startX="225.0" endX="225.0" startY="30.0" endY="55.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="425.0" endX="405.0" startY="225.0" endY="225.0">
+				<Line startX="420.0" endX="395.0" startY="225.0" endY="225.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="225.0" endX="225.0" startY="425.0" endY="405.0">
+				<Line startX="225.0" endX="225.0" startY="420.0" endY="395.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="25.0" endX="45.0" startY="225.0" endY="225.0">
+				<Line startX="30.0" endX="55.0" startY="225.0" endY="225.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
 			</PartDraw>
 			<PartDraw angle="18.0" x="0" y="0" width="450" height="450"
 				pivotX="0.5" pivotY="0.5">
-				<Line startX="225.0" endX="225.0" startY="25.0" endY="45.0">
+				<Line startX="225.0" endX="225.0" startY="30.0" endY="55.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="425.0" endX="405.0" startY="225.0" endY="225.0">
+				<Line startX="420.0" endX="395.0" startY="225.0" endY="225.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="225.0" endX="225.0" startY="425.0" endY="405.0">
+				<Line startX="225.0" endX="225.0" startY="420.0" endY="395.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="25.0" endX="45.0" startY="225.0" endY="225.0">
+				<Line startX="30.0" endX="55.0" startY="225.0" endY="225.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
 			</PartDraw>
 			<PartDraw angle="24.0" x="0" y="0" width="450" height="450"
 				pivotX="0.5" pivotY="0.5">
-				<Line startX="225.0" endX="225.0" startY="25.0" endY="45.0">
+				<Line startX="225.0" endX="225.0" startY="30.0" endY="55.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="425.0" endX="405.0" startY="225.0" endY="225.0">
+				<Line startX="420.0" endX="395.0" startY="225.0" endY="225.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="225.0" endX="225.0" startY="425.0" endY="405.0">
+				<Line startX="225.0" endX="225.0" startY="420.0" endY="395.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="25.0" endX="45.0" startY="225.0" endY="225.0">
+				<Line startX="30.0" endX="55.0" startY="225.0" endY="225.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
 			</PartDraw>
 
 			<PartDraw angle="36.0" x="0" y="0" width="450" height="450"
 				pivotX="0.5" pivotY="0.5">
-				<Line startX="225.0" endX="225.0" startY="25.0" endY="45.0">
+				<Line startX="225.0" endX="225.0" startY="30.0" endY="55.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="425.0" endX="405.0" startY="225.0" endY="225.0">
+				<Line startX="420.0" endX="395.0" startY="225.0" endY="225.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="225.0" endX="225.0" startY="425.0" endY="405.0">
+				<Line startX="225.0" endX="225.0" startY="420.0" endY="395.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="25.0" endX="45.0" startY="225.0" endY="225.0">
+				<Line startX="30.0" endX="55.0" startY="225.0" endY="225.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
 			</PartDraw>
 			<PartDraw angle="42.0" x="0" y="0" width="450" height="450"
 				pivotX="0.5" pivotY="0.5">
-				<Line startX="225.0" endX="225.0" startY="25.0" endY="45.0">
+				<Line startX="225.0" endX="225.0" startY="30.0" endY="55.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="425.0" endX="405.0" startY="225.0" endY="225.0">
+				<Line startX="420.0" endX="395.0" startY="225.0" endY="225.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="225.0" endX="225.0" startY="425.0" endY="405.0">
+				<Line startX="225.0" endX="225.0" startY="420.0" endY="395.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="25.0" endX="45.0" startY="225.0" endY="225.0">
+				<Line startX="30.0" endX="55.0" startY="225.0" endY="225.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
 			</PartDraw>
 			<PartDraw angle="48.0" x="0" y="0" width="450" height="450"
 				pivotX="0.5" pivotY="0.5">
-				<Line startX="225.0" endX="225.0" startY="25.0" endY="45.0">
+				<Line startX="225.0" endX="225.0" startY="30.0" endY="55.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="425.0" endX="405.0" startY="225.0" endY="225.0">
+				<Line startX="420.0" endX="395.0" startY="225.0" endY="225.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="225.0" endX="225.0" startY="425.0" endY="405.0">
+				<Line startX="225.0" endX="225.0" startY="420.0" endY="395.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="25.0" endX="45.0" startY="225.0" endY="225.0">
+				<Line startX="30.0" endX="55.0" startY="225.0" endY="225.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
 			</PartDraw>
 			<PartDraw angle="54.0" x="0" y="0" width="450" height="450"
 				pivotX="0.5" pivotY="0.5">
-				<Line startX="225.0" endX="225.0" startY="25.0" endY="45.0">
+				<Line startX="225.0" endX="225.0" startY="30.0" endY="55.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="425.0" endX="405.0" startY="225.0" endY="225.0">
+				<Line startX="420.0" endX="395.0" startY="225.0" endY="225.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="225.0" endX="225.0" startY="425.0" endY="405.0">
+				<Line startX="225.0" endX="225.0" startY="420.0" endY="395.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="25.0" endX="45.0" startY="225.0" endY="225.0">
+				<Line startX="30.0" endX="55.0" startY="225.0" endY="225.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
 			</PartDraw>
 
 			<PartDraw angle="66.0" x="0" y="0" width="450" height="450"
 				pivotX="0.5" pivotY="0.5">
-				<Line startX="225.0" endX="225.0" startY="25.0" endY="45.0">
+				<Line startX="225.0" endX="225.0" startY="30.0" endY="55.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="425.0" endX="405.0" startY="225.0" endY="225.0">
+				<Line startX="420.0" endX="395.0" startY="225.0" endY="225.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="225.0" endX="225.0" startY="425.0" endY="405.0">
+				<Line startX="225.0" endX="225.0" startY="420.0" endY="395.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="25.0" endX="45.0" startY="225.0" endY="225.0">
+				<Line startX="30.0" endX="55.0" startY="225.0" endY="225.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
 			</PartDraw>
 			<PartDraw angle="72.0" x="0" y="0" width="450" height="450"
 				pivotX="0.5" pivotY="0.5">
-				<Line startX="225.0" endX="225.0" startY="25.0" endY="45.0">
+				<Line startX="225.0" endX="225.0" startY="30.0" endY="55.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="425.0" endX="405.0" startY="225.0" endY="225.0">
+				<Line startX="420.0" endX="395.0" startY="225.0" endY="225.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="225.0" endX="225.0" startY="425.0" endY="405.0">
+				<Line startX="225.0" endX="225.0" startY="420.0" endY="395.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="25.0" endX="45.0" startY="225.0" endY="225.0">
+				<Line startX="30.0" endX="55.0" startY="225.0" endY="225.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
 			</PartDraw>
 			<PartDraw angle="78.0" x="0" y="0" width="450" height="450"
 				pivotX="0.5" pivotY="0.5">
-				<Line startX="225.0" endX="225.0" startY="25.0" endY="45.0">
+				<Line startX="225.0" endX="225.0" startY="30.0" endY="55.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="425.0" endX="405.0" startY="225.0" endY="225.0">
+				<Line startX="420.0" endX="395.0" startY="225.0" endY="225.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="225.0" endX="225.0" startY="425.0" endY="405.0">
+				<Line startX="225.0" endX="225.0" startY="420.0" endY="395.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="25.0" endX="45.0" startY="225.0" endY="225.0">
+				<Line startX="30.0" endX="55.0" startY="225.0" endY="225.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
 			</PartDraw>
 			<PartDraw angle="84.0" x="0" y="0" width="450" height="450"
 				pivotX="0.5" pivotY="0.5">
-				<Line startX="225.0" endX="225.0" startY="25.0" endY="45.0">
+				<Line startX="225.0" endX="225.0" startY="30.0" endY="55.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="425.0" endX="405.0" startY="225.0" endY="225.0">
+				<Line startX="420.0" endX="395.0" startY="225.0" endY="225.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="225.0" endX="225.0" startY="425.0" endY="405.0">
+				<Line startX="225.0" endX="225.0" startY="420.0" endY="395.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="25.0" endX="45.0" startY="225.0" endY="225.0">
+				<Line startX="30.0" endX="55.0" startY="225.0" endY="225.0">
 					<Stroke thickness="7.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
 			</PartDraw>
 
 			<!-- Needle -->
 			<PartDraw name="needle_minute" x="215" y="0" width="20" height="225"
 				pivotX="0.5" pivotY="1.0" blendMode="SRC_ATOP">
-				<Line startX="10" endX="10" startY="24" endY="56">
+				<Line startX="10" endX="10" startY="29" endY="61">
 					<Stroke thickness="10" cap="BUTT"
-						color="[CONFIGURATION.colorMinute]"/>
+						color="[CONFIGURATION.colorMinute.0]"/>
 				</Line>
 				<Transform target="angle" value="[MINUTE]*6.0"/>
 			</PartDraw>
 		</Group>
-		<Group name="index_hour" x="0" y="0" width="450" height="450">
+		<Group name="index_hour" x="0" y="0" width="450" height="450"
+			tintColor="[CONFIGURATION.colorHour.1]">
 			<PartDraw x="0" y="0" width="450" height="450">
-				<Line startX="225.0" endX="225.0" startY="65.0" endY="90.0">
+				<Line startX="225.0" endX="225.0" startY="165.0" endY="200.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="385.0" endX="360.0" startY="225.0" endY="225.0">
+				<Line startX="285.0" endX="260.0" startY="225.0" endY="225.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="225.0" endX="225.0" startY="385.0" endY="360.0">
+				<Line startX="225.0" endX="225.0" startY="285.0" endY="250.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="65.0" endX="90.0" startY="225.0" endY="225.0">
+				<Line startX="165.0" endX="190.0" startY="225.0" endY="225.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
 			</PartDraw>
 			<PartDraw angle="30.0" x="0" y="0" width="450" height="450"
 				pivotX="0.5" pivotY="0.5">
-				<Line startX="225.0" endX="225.0" startY="65.0" endY="90.0">
+				<Line startX="225.0" endX="225.0" startY="165.0" endY="190.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="385.0" endX="360.0" startY="225.0" endY="225.0">
+				<Line startX="285.0" endX="250.0" startY="225.0" endY="225.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="225.0" endX="225.0" startY="385.0" endY="360.0">
+				<Line startX="225.0" endX="225.0" startY="285.0" endY="260.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="65.0" endX="90.0" startY="225.0" endY="225.0">
+				<Line startX="165.0" endX="200.0" startY="225.0" endY="225.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
 			</PartDraw>
 			<PartDraw angle="60.0" x="0" y="0" width="450" height="450"
 				pivotX="0.5" pivotY="0.5">
-				<Line startX="225.0" endX="225.0" startY="65.0" endY="90.0">
+				<Line startX="225.0" endX="225.0" startY="165.0" endY="200.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="385.0" endX="360.0" startY="225.0" endY="225.0">
+				<Line startX="285.0" endX="260.0" startY="225.0" endY="225.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="225.0" endX="225.0" startY="385.0" endY="360.0">
+				<Line startX="225.0" endX="225.0" startY="285.0" endY="250.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
-				<Line startX="65.0" endX="90.0" startY="225.0" endY="225.0">
+				<Line startX="165.0" endX="190.0" startY="225.0" endY="225.0">
 					<Stroke thickness="10.0" cap="BUTT"
-						color="#202020"/>
+						color="#404040"/>
 				</Line>
 			</PartDraw>
 			<PartDraw name="needle_hour" x="215" y="0" width="20" height="225"
 				pivotX="0.5" pivotY="1.0" blendMode="SRC_ATOP">
-				<Line startX="10" endX="10" startY="64" endY="91">
+				<Line startX="10" endX="10" startY="164" endY="211">
 					<Stroke thickness="16" cap="BUTT"
-						color="[CONFIGURATION.colorHour]"/>
+						color="[CONFIGURATION.colorHour.0]"/>
 				</Line>
 				<Transform target="angle" value="[HOUR_0_11]*30.0"/>
 			</PartDraw>
@@ -725,7 +728,7 @@
 
 		<ComplicationSlot name="top" displayName="slot_top"
 			slotId="0" isCustomizable="TRUE"
-			x="175" y="90" width="100" height="100"
+			x="175" y="60" width="100" height="100"
 			supportedTypes="EMPTY RANGED_VALUE MONOCHROMATIC_IMAGE SHORT_TEXT SMALL_IMAGE">
 			<BoundingOval x="0" y="0" width="100" height="100"/>
 			<DefaultProviderPolicy
@@ -740,8 +743,7 @@
 					</Ellipse>
 				</PartDraw>
 				<Group name="icon" x="30" y="30" width="40" height="40">
-					<PartImage x="0" y="0" width="40" height="40"
-						tintColor="[CONFIGURATION.colorSlot.0]">
+					<PartImage x="0" y="0" width="40" height="40">
 						<Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]"/>
 					</PartImage>
 				</Group>
@@ -799,8 +801,7 @@
 				</PartDraw>
 				<Group name="icon" x="15" y="15" width="70" height="70"
 					tintColor="#D0D0D0">
-					<PartImage x="0" y="0" width="70" height="70"
-						tintColor="[CONFIGURATION.colorSlot.1]" blendMode="LUMINOSITY">
+					<PartImage x="0" y="0" width="70" height="70">
 						<Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]"/>
 					</PartImage>
 				</Group>
@@ -846,9 +847,9 @@
 				</PartImage>
 			</Complication>
 		</ComplicationSlot>
-		<ComplicationSlot name="right" displayName="slot_right"
+		<ComplicationSlot name="upper_right" displayName="slot_upperright"
 			slotId="1" isCustomizable="TRUE"
-			x="260" y="175" width="100" height="100"
+			x="271" y="117" width="100" height="100"
 			supportedTypes="EMPTY RANGED_VALUE MONOCHROMATIC_IMAGE SHORT_TEXT SMALL_IMAGE">
 			<BoundingOval x="0" y="0" width="100" height="100"/>
 			<DefaultProviderPolicy
@@ -863,8 +864,7 @@
 					</Ellipse>
 				</PartDraw>
 				<Group name="icon" x="30" y="30" width="40" height="40">
-					<PartImage x="0" y="0" width="40" height="40"
-						tintColor="[CONFIGURATION.colorSlot.0]">
+					<PartImage x="0" y="0" width="40" height="40">
 						<Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]"/>
 					</PartImage>
 				</Group>
@@ -922,8 +922,7 @@
 				</PartDraw>
 				<Group name="icon" x="15" y="15" width="70" height="70"
 					tintColor="#D0D0D0">
-					<PartImage x="0" y="0" width="70" height="70"
-						tintColor="[CONFIGURATION.colorSlot.1]" blendMode="LUMINOSITY">
+					<PartImage x="0" y="0" width="70" height="70">
 						<Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]"/>
 					</PartImage>
 				</Group>
@@ -937,8 +936,127 @@
 				</PartDraw>
 				<Group name="icon" x="37" y="65" width="26" height="26"
 					tintColor="#C0D0D0D0">
-					<PartImage x="0" y="0" width="26" height="26"
-						tintColor="[CONFIGURATION.colorSlot.0]" blendMode="HUE">
+					<PartImage x="0" y="0" width="26" height="26">
+						<Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]"/>
+					</PartImage>
+				</Group>
+				<PartText name="displayText"
+					x="10" y="30" width="80" height="32"
+					tintColor="[CONFIGURATION.colorSlot.1]">
+					<Text align="CENTER" isAutoSize="TRUE">
+						<Font family="SYNC_TO_DEVICE" size="30"
+							width="EXTRA_CONDENSED" weight="LIGHT">
+							<Upper><Template>
+								%s
+								<Parameter expression="[COMPLICATION.TEXT]"/>
+							</Template></Upper>
+						</Font>
+					</Text>
+				</PartText>
+			</Complication>
+			<Complication type="SMALL_IMAGE">
+				<PartDraw name="background"
+					x="5" y="5" width="90" height="90">
+					<Ellipse x="0" y="0" width="90" height="90">
+						<Fill color="#40606060"/>
+					</Ellipse>
+				</PartDraw>
+				<PartImage name="icon"
+					x="15" y="15" width="70" height="70">
+					<Image resource="[COMPLICATION.SMALL_IMAGE]"/>
+				</PartImage>
+			</Complication>
+		</ComplicationSlot>
+		<ComplicationSlot name="lower_right" displayName="slot_upperright"
+			slotId="1" isCustomizable="TRUE"
+			x="271" y="228" width="100" height="100"
+			supportedTypes="EMPTY RANGED_VALUE MONOCHROMATIC_IMAGE SHORT_TEXT SMALL_IMAGE">
+			<BoundingOval x="0" y="0" width="100" height="100"/>
+			<DefaultProviderPolicy
+				defaultSystemProvider="WATCH_BATTERY"
+				defaultSystemProviderType="RANGED_VALUE" />
+			<Complication type="RANGED_VALUE">
+				<PartDraw name="background"
+					x="5" y="5" width="90" height="90">
+					<Variant mode="AMBIENT" target="alpha" value="128"/>
+					<Ellipse x="0" y="0" width="90" height="90">
+						<Fill color="#40606060"/>
+					</Ellipse>
+				</PartDraw>
+				<Group name="icon" x="30" y="30" width="40" height="40">
+					<PartImage x="0" y="0" width="40" height="40">
+						<Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]"/>
+					</PartImage>
+				</Group>
+				<Group name="display" x="0" y="0" width="100" height="100">
+					<PartDraw name="index"
+						x="5" y="5" width="90" height="90"
+						tintColor="[CONFIGURATION.colorSlot.1]">
+						<Arc centerX="45" centerY="45" height="70" width="70"
+							startAngle="-155" endAngle="155">
+							<Stroke color="#404040" thickness="10.0"/>
+						</Arc>
+					</PartDraw>
+					<PartDraw name="needle"
+						x="45" y="5" width="10" height="45"
+						angle="-120" pivotX="0.5" pivotY="1.0"
+						blendMode="SRC_ATOP">
+						<Line startX="5" endX="5" startY="2" endY="19">
+							<Stroke thickness="8.0" cap="BUTT"
+								color="[CONFIGURATION.colorSlot.0]"/>
+						</Line>
+						<Transform target="angle" value="
+							([COMPLICATION.RANGED_VALUE_VALUE]
+							/[COMPLICATION.RANGED_VALUE_MAX]*300) - 150"/>
+					</PartDraw>
+					<!--
+					<PartDraw name="displayNeedleTestX"
+						x="45" y="5" width="10" height="60"
+						angle="-136" pivotX="0.5" pivotY="0.75"
+						tintColor="[CONFIGURATION.colorSecond]" blendMode="OVERLAY">
+						<Line startX="5" endX="5" startY="10" endY="55">
+							<Stroke thickness="3.0" cap="BUTT" color="#808080"/>
+						</Line>
+						<Transform target="angle" value="
+							([ACCELEROMETER_X]+10)*13.5 - 135"/>
+					</PartDraw>
+					<PartDraw name="displayNeedleTestY"
+						x="45" y="5" width="10" height="60"
+						angle="-136" pivotX="0.5" pivotY="0.75"
+						tintColor="[CONFIGURATION.colorSecond]" blendMode="SCREEN">
+						<Line startX="5" endX="5" startY="5" endY="55">
+							<Stroke thickness="3.0" cap="BUTT" color="#D0D0D0"/>
+						</Line>
+						<Transform target="angle" value="
+							([ACCELEROMETER_Y]+10)*13.5 - 135"/>
+					</PartDraw>
+					-->
+				</Group>
+			</Complication>
+			<Complication type="MONOCHROMATIC_IMAGE">
+				<PartDraw name="background"
+					x="5" y="5" width="90" height="90">
+					<Ellipse x="0" y="0" width="90" height="90">
+						<Fill color="#40606060"/>
+					</Ellipse>
+				</PartDraw>
+				<Group name="icon" x="15" y="15" width="70" height="70"
+					tintColor="#D0D0D0">
+					<PartImage x="0" y="0" width="70" height="70">
+						<Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]"/>
+					</PartImage>
+				</Group>
+			</Complication>
+			<Complication type="SHORT_TEXT">
+				<PartDraw name="background"
+					x="5" y="5" width="90" height="90">
+					<Ellipse x="0" y="0" width="90" height="90">
+						<Fill color="#40606060"/>
+					</Ellipse>
+				</PartDraw>
+				<Group name="icon" x="37" y="65" width="26" height="26"
+					tintColor="#C0D0D0D0">
+					<PartImage x="0" y="0" width="26" height="26">
 						<Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]"/>
 					</PartImage>
 				</Group>
@@ -971,7 +1089,7 @@
 		</ComplicationSlot>
 		<ComplicationSlot name="bottom" displayName="slot_bottom"
 			slotId="2" isCustomizable="TRUE"
-			x="175" y="260" width="100" height="100"
+			x="175" y="290" width="100" height="100"
 			supportedTypes="EMPTY RANGED_VALUE MONOCHROMATIC_IMAGE SHORT_TEXT SMALL_IMAGE">
 			<BoundingOval x="0" y="0" width="100" height="100"/>
 			<DefaultProviderPolicy
@@ -986,8 +1104,7 @@
 					</Ellipse>
 				</PartDraw>
 				<Group name="icon" x="30" y="30" width="40" height="40">
-					<PartImage x="0" y="0" width="40" height="40"
-						tintColor="[CONFIGURATION.colorSlot.0]">
+					<PartImage x="0" y="0" width="40" height="40">
 						<Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]"/>
 					</PartImage>
 				</Group>
@@ -1045,8 +1162,7 @@
 				</PartDraw>
 				<Group name="icon" x="15" y="15" width="70" height="70"
 					tintColor="#D0D0D0">
-					<PartImage x="0" y="0" width="70" height="70"
-						tintColor="[CONFIGURATION.colorSlot.1]" blendMode="LUMINOSITY">
+					<PartImage x="0" y="0" width="70" height="70">
 						<Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]"/>
 					</PartImage>
 				</Group>
@@ -1060,8 +1176,7 @@
 				</PartDraw>
 				<Group name="icon" x="37" y="65" width="26" height="26"
 					tintColor="#C0D0D0D0">
-					<PartImage x="0" y="0" width="26" height="26"
-						tintColor="[CONFIGURATION.colorSlot.0]" blendMode="HUE">
+					<PartImage x="0" y="0" width="26" height="26">
 						<Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]"/>
 					</PartImage>
 				</Group>
@@ -1092,9 +1207,9 @@
 				</PartImage>
 			</Complication>
 		</ComplicationSlot>
-		<ComplicationSlot name="left" displayName="slot_left"
+		<ComplicationSlot name="lower_left" displayName="slot_lowerleft"
 			slotId="3" isCustomizable="TRUE"
-			x="90" y="175" width="100" height="100"
+			x="79" y="228" width="100" height="100"
 			supportedTypes="EMPTY RANGED_VALUE MONOCHROMATIC_IMAGE SHORT_TEXT SMALL_IMAGE">
 			<BoundingOval x="0" y="0" width="100" height="100"/>
 			<DefaultProviderPolicy
@@ -1109,8 +1224,7 @@
 					</Ellipse>
 				</PartDraw>
 				<Group name="icon" x="30" y="30" width="40" height="40">
-					<PartImage x="0" y="0" width="40" height="40"
-						tintColor="[CONFIGURATION.colorSlot.0]">
+					<PartImage x="0" y="0" width="40" height="40">
 						<Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]"/>
 					</PartImage>
 				</Group>
@@ -1168,8 +1282,7 @@
 				</PartDraw>
 				<Group name="icon" x="15" y="15" width="70" height="70"
 					tintColor="#D0D0D0">
-					<PartImage x="0" y="0" width="70" height="70"
-						tintColor="[CONFIGURATION.colorSlot.1]" blendMode="LUMINOSITY">
+					<PartImage x="0" y="0" width="70" height="70">
 						<Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]"/>
 					</PartImage>
 				</Group>
@@ -1183,8 +1296,127 @@
 				</PartDraw>
 				<Group name="icon" x="37" y="65" width="26" height="26"
 					tintColor="#C0D0D0D0">
-					<PartImage x="0" y="0" width="26" height="26"
-						tintColor="[CONFIGURATION.colorSlot.0]" blendMode="HUE">
+					<PartImage x="0" y="0" width="26" height="26">
+						<Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]"/>
+					</PartImage>
+				</Group>
+				<PartText name="displayText"
+					x="10" y="30" width="80" height="32"
+					tintColor="[CONFIGURATION.colorSlot.1]">
+					<Text align="CENTER" isAutoSize="TRUE">
+						<Font family="SYNC_TO_DEVICE" size="30"
+							width="EXTRA_CONDENSED" weight="LIGHT">
+							<Upper><Template>
+								%s
+								<Parameter expression="[COMPLICATION.TEXT]"/>
+							</Template></Upper>
+						</Font>
+					</Text>
+				</PartText>
+			</Complication>
+			<Complication type="SMALL_IMAGE">
+				<PartDraw name="background"
+					x="5" y="5" width="90" height="90">
+					<Ellipse x="0" y="0" width="90" height="90">
+						<Fill color="#40606060"/>
+					</Ellipse>
+				</PartDraw>
+				<PartImage name="icon"
+					x="15" y="15" width="70" height="70">
+					<Image resource="[COMPLICATION.SMALL_IMAGE]"/>
+				</PartImage>
+			</Complication>
+		</ComplicationSlot>
+		<ComplicationSlot name="upper_left" displayName="slot_upperleft"
+			slotId="3" isCustomizable="TRUE"
+			x="79" y="117" width="100" height="100"
+			supportedTypes="EMPTY RANGED_VALUE MONOCHROMATIC_IMAGE SHORT_TEXT SMALL_IMAGE">
+			<BoundingOval x="0" y="0" width="100" height="100"/>
+			<DefaultProviderPolicy
+				defaultSystemProvider="WATCH_BATTERY"
+				defaultSystemProviderType="RANGED_VALUE" />
+			<Complication type="RANGED_VALUE">
+				<PartDraw name="background"
+					x="5" y="5" width="90" height="90">
+					<Variant mode="AMBIENT" target="alpha" value="128"/>
+					<Ellipse x="0" y="0" width="90" height="90">
+						<Fill color="#40606060"/>
+					</Ellipse>
+				</PartDraw>
+				<Group name="icon" x="30" y="30" width="40" height="40">
+					<PartImage x="0" y="0" width="40" height="40">
+						<Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]"/>
+					</PartImage>
+				</Group>
+				<Group name="display" x="0" y="0" width="100" height="100">
+					<PartDraw name="index"
+						x="5" y="5" width="90" height="90"
+						tintColor="[CONFIGURATION.colorSlot.1]">
+						<Arc centerX="45" centerY="45" height="70" width="70"
+							startAngle="-155" endAngle="155">
+							<Stroke color="#404040" thickness="10.0"/>
+						</Arc>
+					</PartDraw>
+					<PartDraw name="needle"
+						x="45" y="5" width="10" height="45"
+						angle="-120" pivotX="0.5" pivotY="1.0"
+						blendMode="SRC_ATOP">
+						<Line startX="5" endX="5" startY="2" endY="19">
+							<Stroke thickness="8.0" cap="BUTT"
+								color="[CONFIGURATION.colorSlot.0]"/>
+						</Line>
+						<Transform target="angle" value="
+							([COMPLICATION.RANGED_VALUE_VALUE]
+							/[COMPLICATION.RANGED_VALUE_MAX]*300) - 150"/>
+					</PartDraw>
+					<!--
+					<PartDraw name="displayNeedleTestX"
+						x="45" y="5" width="10" height="60"
+						angle="-136" pivotX="0.5" pivotY="0.75"
+						tintColor="[CONFIGURATION.colorSecond]" blendMode="OVERLAY">
+						<Line startX="5" endX="5" startY="10" endY="55">
+							<Stroke thickness="3.0" cap="BUTT" color="#808080"/>
+						</Line>
+						<Transform target="angle" value="
+							([ACCELEROMETER_X]+10)*13.5 - 135"/>
+					</PartDraw>
+					<PartDraw name="displayNeedleTestY"
+						x="45" y="5" width="10" height="60"
+						angle="-136" pivotX="0.5" pivotY="0.75"
+						tintColor="[CONFIGURATION.colorSecond]" blendMode="SCREEN">
+						<Line startX="5" endX="5" startY="5" endY="55">
+							<Stroke thickness="3.0" cap="BUTT" color="#D0D0D0"/>
+						</Line>
+						<Transform target="angle" value="
+							([ACCELEROMETER_Y]+10)*13.5 - 135"/>
+					</PartDraw>
+					-->
+				</Group>
+			</Complication>
+			<Complication type="MONOCHROMATIC_IMAGE">
+				<PartDraw name="background"
+					x="5" y="5" width="90" height="90">
+					<Ellipse x="0" y="0" width="90" height="90">
+						<Fill color="#40606060"/>
+					</Ellipse>
+				</PartDraw>
+				<Group name="icon" x="15" y="15" width="70" height="70"
+					tintColor="#D0D0D0">
+					<PartImage x="0" y="0" width="70" height="70">
+						<Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]"/>
+					</PartImage>
+				</Group>
+			</Complication>
+			<Complication type="SHORT_TEXT">
+				<PartDraw name="background"
+					x="5" y="5" width="90" height="90">
+					<Ellipse x="0" y="0" width="90" height="90">
+						<Fill color="#40606060"/>
+					</Ellipse>
+				</PartDraw>
+				<Group name="icon" x="37" y="65" width="26" height="26"
+					tintColor="#C0D0D0D0">
+					<PartImage x="0" y="0" width="26" height="26">
 						<Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]"/>
 					</PartImage>
 				</Group>
